@@ -1,0 +1,11 @@
+{
+    "api_key": "AIzaSyBfuZ9fMxs34Fl3RAQ1tRdD365cmE8qVfY",
+    "model_name": "gemini-1.5-flash",
+    "api_url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent",
+    "screenshot_timeout": 30,
+    "speech_timeout": 10,
+    "max_response_length": 500,
+    "window_width": 1000,
+    "window_height": 800,
+    "theme": "medical"
+} 

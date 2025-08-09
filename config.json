@@ -1,0 +1,16 @@
+{
+    "api_key": "AIzaSyBfuZ9fMxs34Fl3RAQ1tRdD365cmE8qVfY",
+    "model_name": "gemini-1.5-flash",
+    "api_url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent",
+    "screenshot_timeout": 30,
+    "speech_timeout": 10,
+    "max_response_length": 500,
+    "window_width": 1000,
+    "window_height": 800,
+    "theme": "medical",
+    "elevenlabs": {
+        "api_key": "sk_5739454fe379ad505b499c0fb7893b02c908064d1c70cdf8",
+        "voice_id": "21m00Tcm4TlvDq8ikWAM",
+        "model": "eleven_multilingual_v2"
+    }
+}     
